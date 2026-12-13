@@ -1,6 +1,6 @@
 # 赛博绿脉 · Cyber Green Veins
 
-**[下载完整工程 ZIP](https://github.com/2183868522-collab/Cyber-Green-Veins/releases/download/v1.0.0/Cyber-Green-Veins-v1.0.0.zip)** · [English](README.md) · [声音设置](Ableton/README.md) · [接线图](Arduino/Hardware/Cyber_Green_Veins_Circuit_Connection.svg)
+**[下载完整工程 ZIP](https://github.com/2183868522-collab/Cyber-Green-Veins/releases/download/v1.1.0/Cyber-Green-Veins-v1.1.0.zip)** · [English](README.md) · [声音设置](Ableton/README.md) · [接线图](Arduino/Hardware/Cyber_Green_Veins_Circuit_Connection.svg)
 
 用手电筒照向植物的根、茎、叶，投影里的一棵粒子树随之生长。根部泛起脉冲，茎部伸出带状枝条，叶片逐渐展开。三路光信号同时改变贝斯、和弦与铺底声部。移开光源后，树的各部分以不同的速度消退。
 
@@ -39,10 +39,10 @@
 
 两种控制方式共用这一步。原工程使用 **Live 12 Suite 12.4.16**、Max for Live 和 TDAbleton 2.5.2。软件和 Max 设备需要另装。TD 默认关闭 **Connect**，方便独立预览画面。
 
-1. 按 [Ableton 安装与播放说明](Ableton/README.md) 配置 TDAbleton。首次体验请打开 **[CGV Demo.als](Ableton/CGV%20Demo.als)**。包内附三条重新合成的循环，沿用原作的控制关系，音色与原作有区别。
-2. 在 `/project1/tdAbletonPackage/tdAbleton` 开启 **Connect**。调低监听音量，在 Live 编曲视图定位到 **1.1.1**，按空格播放。展开第 1 轨组，改变光照时观察三个声部的推子。第 3 轨 Echo 默认旁通。
+1. 按 [Ableton 安装与播放说明](Ableton/README.md) 配置 TDAbleton。打开 **[CGV Original.als](Ableton/CGV%20Original.als)** 即可使用原作的和弦、贝斯与铺底音色。三条原始 WAV 已附在 [Ableton/Samples/Imported](Ableton/Samples/Imported)，请保持目录结构不变。
+2. **播放前调低监听音量，并将第 3、4 轨的 Echo 反馈均调至 35%。** 在 `/project1/tdAbletonPackage/tdAbleton` 开启 **Connect**。在 Live 编曲视图定位到 **1.1.1**，按空格播放。展开第 1 轨组，改变光照时观察三个声部的推子。第 3 轨 Echo 默认旁通。
 3. 推子不动时检查 Live 的 **TouchDesigner** 控制面板设置。如果 TD 提示找不到目标，在 `abletonTrack`、`abletonTrack2`、`abletonTrack3` 上分别重选第 3、2、4 轨。在 `abletonParameter`、`abletonParameter2` 上分别重选第 3、4 轨的 **Echo → Feedback**。
 
-两份公开版 TD 工程都将 Echo 反馈控制范围调整为最高 75%。[原版 Live 工程](Ableton/CGV%20Original.als) 保留原有设置，需要自行补齐三条已获授权的 AU_NTSR 采样。**播放原版前请先调低反馈量。** [文件清单及反馈初值](Ableton/README.md) 中列出了具体数值。TD 已内嵌运行所需的回调，另附 [Python 源码](TouchDesigner/Source) 便于阅读。
+[CGV Demo.als](Ableton/CGV%20Demo.als) 保留相同的控制方式，使用三条重新合成的循环。两份 TD 工程发送的 Echo 反馈值最高为 75%。详见 [文件清单及反馈初值](Ableton/README.md)。TD 已内嵌运行所需的回调，另附 [Python 源码](TouchDesigner/Source) 便于阅读。
 
 *公开版基于 R13 作品集工程整理。Arduino 程序已通过 Uno 编译，Python 源码已通过编译。本次未在 TouchDesigner、Live 和实体传感器之间进行完整联调。*

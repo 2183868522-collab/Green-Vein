@@ -1,6 +1,6 @@
 # Cyber Green Veins · 赛博绿脉
 
-**[Download the complete project](https://github.com/2183868522-collab/Cyber-Green-Veins/releases/download/v1.0.0/Cyber-Green-Veins-v1.0.0.zip)** · [中文使用说明](README.zh-CN.md) · [Sound setup](Ableton/README.md#english) · [Wiring diagram](Arduino/Hardware/Cyber_Green_Veins_Circuit_Connection.svg)
+**[Download the complete project](https://github.com/2183868522-collab/Cyber-Green-Veins/releases/download/v1.1.0/Cyber-Green-Veins-v1.1.0.zip)** · [中文使用说明](README.zh-CN.md) · [Sound setup](Ableton/README.md#english) · [Wiring diagram](Arduino/Hardware/Cyber_Green_Veins_Circuit_Connection.svg)
 
 Shine a light on the roots, stem or leaves of a plant and a second tree grows in particles. Three light sensors shape the projection and mix three layers of sound. The roots send out a pulse, the stem draws ribbons and the canopy unfolds. Take the light away and each part fades at its own pace.
 
@@ -44,10 +44,10 @@ The sketch sends `Light1,Light2,Light3` once and then approximately 20 rows per 
 
 Both editions work with **Live 12 Suite 12.4.16**, Max for Live and TDAbleton 2.5.2. The software and Max devices are installed separately. **Connect** is off by default so you can preview the visuals independently.
 
-1. Follow the [TDAbleton installation and playback guide](Ableton/README.md#english). Open **[CGV Demo.als](Ableton/CGV%20Demo.als)** for the three included, newly synthesized loops. The demo preserves the control layout and uses different sounds from the original installation.
-2. Enable **Connect** at `/project1/tdAbletonPackage/tdAbleton`. Lower the monitor volume, open Arrangement View, select **1.1.1** and press **Space**. Expand the first group and watch the three track faders as you change the light. Track 3's Echo starts bypassed.
+1. Follow the [TDAbleton setup guide](Ableton/README.md#english). Open **[CGV Original.als](Ableton/CGV%20Original.als)** to hear the installation’s original chords, bass and pad. Keep all three included WAV files in [Ableton/Samples/Imported](Ableton/Samples/Imported).
+2. **Lower the monitor volume and set Echo feedback on tracks 3 and 4 to 35% before playback.** Enable **Connect** at `/project1/tdAbletonPackage/tdAbleton`. In Arrangement View, select **1.1.1** and press **Space**. Expand the first group and watch the three track faders as you change the light. Track 3's Echo starts bypassed.
 3. If the faders stay still, check the **TouchDesigner** control surface in Live. If a component reports a missing target, reselect tracks 3, 2 and 4 on `abletonTrack`, `abletonTrack2` and `abletonTrack3`, respectively. For `abletonParameter` and `abletonParameter2`, choose **Echo → Feedback** on tracks 3 and 4.
 
-Both public TouchDesigner projects scale Echo feedback to a maximum of 75%. The [original Live Set](Ableton/CGV%20Original.als) keeps its original saved settings and requires three separately licensed AU_NTSR loops. **Lower feedback before playing that Set.** See the [sample list and levels](Ableton/README.md). The [Python callbacks](TouchDesigner/Source) are embedded in the two projects and included here for reading.
+[CGV Demo.als](Ableton/CGV%20Demo.als) offers the same controls with three alternative synthesized loops. Both TouchDesigner projects limit the Echo feedback they send to 75%. See the [sample list and saved feedback levels](Ableton/README.md#english). The [Python callbacks](TouchDesigner/Source) are embedded in both projects and included here for reading.
 
 *Built from the R13 portfolio project. The Arduino sketch was compiled for Uno and the Python sources compiled successfully. Playback with Live, TouchDesigner and physical sensors has not been verified end to end for this distribution.*
