@@ -1,0 +1,13 @@
+.DS_Store
+Thumbs.db
+Desktop.ini
+__pycache__/
+*.pyc
+*.asd
+*.bkp*
+*.toe.dir/
+*.toe.toc
+*.toe.save
+*.1.toe
+Backup/
+Ableton/Samples/Imported/
