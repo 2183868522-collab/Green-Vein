@@ -8,7 +8,7 @@ Shine a light on the roots, stem or leaves of a plant and a second tree grows in
 
 ## Creators and my role
 
-I’m **YUXUAN YANG**. I created Green Vein with **TIANYI GAO** and **ZHENYU ZHAO**. As a core member of our three-person team, I helped shape the initial concept and handled audio processing and system integration in Ableton Live. I mapped the three light inputs to track volume and echo feedback, refined the particle effects in TouchDesigner, and helped set up the installation on site.
+I’m **YUXUAN YANG**. I created Green Vein with **TIANYI GAO** and **ZHENYU ZHAO**. As the leader and the core member of our three-person team, I helped shape the initial concept and handled audio processing and system integration in Ableton Live. I mapped the three light inputs to track volume and echo feedback, refined the particle effects in TouchDesigner, and helped set up the installation on site.
 
 ## Try it without hardware
 
