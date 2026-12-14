@@ -1,4 +1,4 @@
-"""Cyber Green Veins · 赛博绿脉 — three light inputs over local OSC/UDP."""
+"""Green Vein · 赛博绿脉 — three light inputs over local OSC/UDP."""
 
 import socket
 import struct
@@ -83,7 +83,7 @@ class Controller:
         self.values = [tk.IntVar(value=x) for x in STAGES[0][1]]
         self.sliders, self.readouts = [], []
         self.stages = []
-        root.title("Cyber Green Veins  ·  赛博绿脉")
+        root.title("Green Vein  ·  赛博绿脉")
         root.configure(bg=BG)
 
         def pt(points):
@@ -103,7 +103,7 @@ class Controller:
         panel = tk.Frame(root, bg=BG, padx=pt(15), pady=pt(13))
         panel.pack(fill="both", expand=True)
         panel.columnconfigure(1, weight=1)
-        tk.Label(panel, text="Cyber Green Veins", fg=TEXT, bg=BG,
+        tk.Label(panel, text="Green Vein", fg=TEXT, bg=BG,
                  font=(family, 16, "bold")).grid(row=0, column=0, columnspan=2, sticky="w")
         tk.Label(panel, text="赛博绿脉", fg=ACCENT, bg=BG,
                  font=(family, 11)).grid(row=0, column=2, sticky="e")

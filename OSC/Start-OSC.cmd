@@ -1,5 +1,6 @@
 @echo off
 setlocal
+title Green Vein - OSC
 where py.exe >nul 2>nul
 if errorlevel 1 (
     python.exe "%~dp0controller.py"

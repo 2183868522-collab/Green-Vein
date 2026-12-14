@@ -1,4 +1,4 @@
-"""Embedded in CGV-OSC.toe as /project1/osc_callbacks, an OSC In DAT callback."""
+"""Embedded in Green Vein - OSC.toe as /project1/osc_callbacks, an OSC In DAT callback."""
 import math
 import time
 
