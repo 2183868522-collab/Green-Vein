@@ -6,6 +6,10 @@
 
 ![R13 实际输出，从左到右分别为单独触发根、茎、叶以及三路同时触发](docs/green-vein.png)
 
+## 创作团队与我的分工
+
+我是 **YUXUAN YANG**。《赛博绿脉》由我与 **TIANYI GAO**、**ZHENYU ZHAO** 三人共同创作。作为团队核心成员，我参与了作品的前期概念构思，负责在 Ableton Live 中进行音频处理与系统集成，让三路光照信号控制各声部的音量和回声反馈。我还在 TouchDesigner 中优化了粒子视觉效果，并参与了装置的现场搭建。
+
 ## 方式一 · OSC 简易控制版
 
 1. 完整解压 ZIP。用 TouchDesigner 打开 **[Green Vein - OSC.toe](TouchDesigner/Green%20Vein%20-%20OSC.toe)**。工程使用 **2025.33230** 构建。保持时间轴播放，画面会自动循环演示根、茎、叶。右击 `/project1/out1` 选 **View** 查看，或按 **F1** 进入放映模式，按 **Esc** 返回。只看自动演示时，仅需 TouchDesigner。

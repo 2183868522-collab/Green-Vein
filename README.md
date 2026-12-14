@@ -6,6 +6,10 @@ Shine a light on the roots, stem or leaves of a plant and a second tree grows in
 
 ![R13 render captures showing root, stem and leaf responses in isolation, followed by all three together](docs/green-vein.png)
 
+## Creators and my role
+
+I’m **YUXUAN YANG**. I created Green Vein with **TIANYI GAO** and **ZHENYU ZHAO**. As a core member of our three-person team, I helped shape the initial concept and handled audio processing and system integration in Ableton Live. I mapped the three light inputs to track volume and echo feedback, refined the particle effects in TouchDesigner, and helped set up the installation on site.
+
 ## Try it without hardware
 
 1. Extract the whole ZIP. Open **[Green Vein - OSC.toe](TouchDesigner/Green%20Vein%20-%20OSC.toe)** in TouchDesigner. The project was built with **2025.33230**. With the timeline running, the tree cycles through the three zones. Right-click `/project1/out1` and choose **View**, or press **F1** for Perform Mode and **Esc** to return. This visual preview only needs TouchDesigner.
